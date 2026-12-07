@@ -1,0 +1,17 @@
+config.yaml
+config.yaml.bak
+.secrets.json
+.browser-profile/
+data/
+.venv/
+__pycache__/
+resume/*.pdf
+
+# personal / machine-specific (never publish)
+*.bak
+config.yaml.previous-profile.bak
+resume/*
+!resume/.gitkeep
+logs/
+.DS_Store
+data/ai_answers.json

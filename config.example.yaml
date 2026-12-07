@@ -1,0 +1,292 @@
+# Copy this file to config.yaml and fill in your details. config.yaml is git-ignored.
+profile:
+  name: Your Name
+  email: your.email@gmail.com
+  phone: +91XXXXXXXXXX
+  city: Your City
+  linkedin_url: https://www.linkedin.com/in/your-profile/
+  resume_path: resume/Your_Resume.pdf
+  total_experience_years: 3
+  current_ctc_lpa: ''
+  expected_ctc_lpa: ''
+  notice_period_days: '30'
+search:
+  keywords:
+  - Software Development Engineer 2
+  - SDE 2
+  - Machine Learning Engineer
+  - AI Engineer
+  - LLM Engineer
+  locations:
+  - Bengaluru
+  - Pune
+  - Remote
+  posted_within_days: 1
+  max_jobs_per_query: 10
+  sources:
+  - linkedin
+  linkedin_easy_apply_only: true
+scoring:
+  must_have:
+  - '"SDE II" OR "SDE 2" OR "SDE-2" OR "Software Development Engineer II" OR "Software Engineer II"'
+  nice_to_have:
+  - generative ai
+  - genai
+  - llm
+  - langchain
+  - langgraph
+  - rag
+  - agentic
+  - agents
+  - machine learning
+  - nlp
+  - gcp
+  - vertex ai
+  - aws
+  - azure
+  - react
+  - sql
+  - vector
+  - embeddings
+  - mongodb
+  - c++
+  exclude_keywords:
+  - internship
+  - unpaid
+  - commission only
+  - field sales
+  - cold calling
+  title_must_include_any: []
+  title_exclude:
+  - intern
+  - trainee
+  - principal
+  - staff
+  - director
+  - head
+  - manager
+  - architect
+  - sales
+  - marketing
+  - support engineer
+  - teacher
+  - tutor
+  min_score_to_apply: 83
+limits:
+  applications_per_day: 25
+  connection_requests_per_day: 15
+  messages_per_day: 20
+  emails_per_day: 20
+  min_delay_seconds: 4
+  max_delay_seconds: 11
+answers:
+  rules:
+  - match:
+    - select your total additional months of
+    answer: 3 months
+  - match:
+    - select your total additional months of
+    answer: '3'
+  - match:
+    - select your total additional months of
+    answer: '3'
+  - match:
+    - your expected hourly rate
+    answer: '50'
+  - match:
+    - highest qualification
+    - highest education
+    - degree
+    - education level
+    answer: B.Tech
+  - match:
+    - bachelor
+    answer: 'Yes'
+  - match:
+    - cgpa
+    - gpa
+    - percentage in graduation
+    answer: '8.0'
+  - match:
+    - graduation year
+    - year of graduation
+    - year of passing
+    - passing year
+    answer: '2023'
+  - match:
+    - college
+    - university
+    - institute
+    answer: Your College
+  - match:
+    - current company
+    - current employer
+    answer: Your Company
+  - match:
+    - github
+    - portfolio
+    answer: https://github.com/your-username
+  - match:
+    - notice period
+    answer: '{notice_period_days}'
+  - match:
+    - current ctc
+    - current salary
+    - current annual
+    - current compensation
+    answer: '{current_ctc_lpa}'
+  - match:
+    - expected ctc
+    - expected salary
+    - expected annual
+    - expected compensation
+    answer: '{expected_ctc_lpa}'
+  - match:
+    - total experience
+    - overall experience
+    - total years of
+    - years of work experience
+    answer: '{total_experience_years}'
+  - match:
+    - mobile
+    - phone
+    answer: '{phone}'
+  - match:
+    - linkedin
+    answer: '{linkedin_url}'
+  - match:
+    - email
+    answer: '{email}'
+  - match:
+    - current city
+    - current location
+    - where are you located
+    - city
+    answer: '{city}'
+  - match:
+    - legally authorized
+    - legally authorised
+    - authorized to work
+    - authorised to work
+    answer: 'Yes'
+  - match:
+    - sponsorship
+    - visa
+    answer: 'No'
+  - match:
+    - relocate
+    - relocation
+    answer: 'Yes'
+  - match:
+    - commut
+    - on-site
+    - onsite
+    - hybrid
+    - work from office
+    answer: 'Yes'
+  - match:
+    - immediate
+    - join immediately
+    - immediate joiner
+    answer: 'No'
+  - match:
+    - english
+    - proficiency
+    answer: Professional
+  default_years_for_skill: '3'
+  unknown_question_policy: skip
+email:
+  enabled: true
+  smtp_host: smtp.gmail.com
+  smtp_port: 587
+  imap_host: imap.gmail.com
+  username: your.email@gmail.com
+  password_env: JOB_AGENT_EMAIL_PASSWORD
+  followup_after_days: 5
+  max_followups: 2
+  attach_resume: true
+referrals:
+  enabled: true
+  hr_headline_keywords:
+  - recruit
+  - talent
+  - hr
+  - human resources
+  - hiring
+  - people partner
+  message_any_first_degree: true
+  max_people_per_company: 2
+  referral_first: true
+  followup_after_days: 1
+  apply_after_followup_days: 1
+  max_referral_followups: 1
+templates:
+  hr_email_subject: Application for {title} – {my_name}
+  hr_email_body: 'Dear Hiring Team,
+
+
+    I came across the {title} role at {company} and have applied for it. I bring {years}+ years of experience in <your field>,
+    and I believe I can add value to your team.
+
+
+    My CV is attached. I''d be glad to discuss how I can contribute.
+
+
+    Job link: {url}
+
+
+    Kind regards,
+
+    {my_name}
+
+    {phone} | {linkedin_url}
+
+    '
+  followup_subject: 'Re: Application for {title} – {my_name}'
+  followup_body: 'Dear Hiring Team,
+
+
+    I''m following up on my application for the {title} role at {company}, sent on {sent_date}.
+
+    I remain very interested and would welcome the chance to speak with you.
+
+
+    Kind regards,
+
+    {my_name}
+
+    {phone} | {linkedin_url}
+
+    '
+  referral_message: 'Hi {first_name}, I''m {my_name}, currently a <your role> at <your company>. I''m exploring opportunities
+    and came across the {title} role at {company}.
+
+
+    Link : {url}
+
+
+    If this role isn''t the right fit, I''d also love to hear about similar openings on your team or within {company}.
+
+
+    I''d really appreciate any guidance or referral. Happy to share my resume and additional details.
+
+
+    Thanks!'
+  connection_note: Hi {first_name}, I've applied for the {title} role at {company} and would love to connect. - {my_name}
+  referral_followup: Hi {first_name}, just following up on my note about the {title} role at {company} ({url}). I'd be grateful
+    for a referral or any pointers whenever you get a moment. Thanks!
+schedule:
+  enabled: true
+  time: '10:00'
+  dry_run: true
+browser:
+  profile_dir: .browser-profile
+  headless: false
+  slow_mo_ms: 60
+tracker:
+  db_path: data/jobs.db
+  excel_path: data/Job_Tracker.xlsx
+ai:
+  enabled: true
+  model: gpt-5-mini
+  resume_text_path: resume/resume_text.txt
