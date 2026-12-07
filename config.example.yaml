@@ -71,6 +71,13 @@ scoring:
   - support engineer
   - teacher
   - tutor
+  - junior
+  - compiler
+  - founder's office
+  - risk
+  - audit
+  - fresher
+  - new grad
   min_score_to_apply: 83
 limits:
   applications_per_day: 25

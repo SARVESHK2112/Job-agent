@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copy to ~/Library/LaunchAgents/com.jobagent.daily.plist, replace /PATH/TO/job-agent, then:
+     launchctl load ~/Library/LaunchAgents/com.jobagent.daily.plist -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.jobagent.daily</string>
+  <key>ProgramArguments</key><array>
+    <string>/PATH/TO/job-agent/.venv/bin/python</string>
+    <string>/PATH/TO/job-agent/scripts/scheduled_run.py</string>
+  </array>
+  <key>WorkingDirectory</key><string>/PATH/TO/job-agent</string>
+  <key>StartInterval</key><integer>1800</integer>
+  <key>RunAtLoad</key><false/>
+  <key>StandardOutPath</key><string>/PATH/TO/job-agent/logs/scheduled.log</string>
+  <key>StandardErrorPath</key><string>/PATH/TO/job-agent/logs/scheduled.log</string>
+</dict></plist>
